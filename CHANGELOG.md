@@ -1,5 +1,9 @@
 # kysely-extends-pg-query changelog
 
+## 0.4.0 (2026-12-12)
+
+- deps: support Kysely 0.28.x
+
 ## 0.3.1 (2026-10-31)
 
 - fix: serialize JSON values in conflict updates without auto-update settings, including when the INSERT omits the JSON column
