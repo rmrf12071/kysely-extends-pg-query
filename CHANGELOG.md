@@ -2,7 +2,8 @@
 
 ## 0.4.0 (2026-12-12)
 
-- deps: support Kysely 0.28.x
+- deps: update Kysely 0.27.3 to 0.28.20
+- deps: update pg-pool 3.6.2 to 3.14.0
 
 ## 0.3.1 (2026-10-31)
 

@@ -29,7 +29,7 @@
   "devDependencies": {
     "@types/node": "^24.0.0",
     "kysely": "^0.28.20",
-    "pg-pool": "^3.6.2",
+    "pg-pool": "^3.14.0",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
